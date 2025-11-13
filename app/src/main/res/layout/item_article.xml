@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:background="#BCD8E3">
+
+    <TextView
+        android:id="@+id/tv_article_title"
+        android:layout_width="0dp"
+        android:layout_weight="1"
+        android:layout_height="wrap_content"
+        android:padding="8dp"
+        android:minLines="2"
+        android:maxLines="2"
+        android:ellipsize="end"
+        android:text="긴제목긴제목긴제목긴제목긴제목긴제목긴제목긴제목긴제목긴제목긴제목긴제목긴제목긴제목긴제목긴제목긴제목"
+        android:textColor="#000000"
+        android:textSize="18sp" />
+
+    <androidx.appcompat.widget.AppCompatCheckBox
+        android:id="@+id/cb_article_item"
+        android:layout_width="wrap_content"
+        android:layout_height="match_parent"
+        android:layout_marginLeft="8dp"
+        android:scaleX="2"
+        android:scaleY="2"
+        />
+
+<!--        android:button="@drawable/check_box_24dp_e3e3e3_fill0_wght400_grad0_opsz24"-->
+<!--        android:buttonTint="@color/black"-->
+
+</LinearLayout>
